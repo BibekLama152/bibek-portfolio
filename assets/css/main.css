@@ -259,3 +259,8 @@ main > .section.tab-panel { border-top: none; }
 .contact-button{padding:22px 20px;border-radius:16px;font-size:1.15rem;text-align:center;line-height:1.35}
 .contact-button span{font-size:.9rem;font-weight:500;opacity:.85;word-break:break-word}
 .skill-card,.repo-card{padding:24px}
+
+/* Graduation photo beside hero heading */
+.hero-intro{display:flex;align-items:center;gap:24px;margin-bottom:20px}
+.hero-intro h1{margin-bottom:0}
+.profile-photo{flex:0 0 auto;width:132px;height:132px;object-fit:cover;border-radius:50%;border:4px solid var(--surface);box-shadow:0 8px 24px rgba(30,50,38,.18)}
