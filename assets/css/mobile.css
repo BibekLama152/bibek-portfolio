@@ -21,3 +21,10 @@
   .section { padding: 34px 0; }
   .project { padding: 18px; }
 }
+
+@media (max-width: 640px) {
+  .site-header { flex-wrap: nowrap; }
+  .brand { flex: 0 0 auto; }
+  .site-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .site-nav::-webkit-scrollbar { display: none; }
+}

@@ -11,26 +11,25 @@
 <body>
   <!-- Header: name on the left, section links on the right -->
   <header class="site-header">
-    <a class="brand" href="#top">Bibek Lama</a>
-    <nav class="site-nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#background">Background</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+    <a class="brand" href="#home" data-tab-link="home">Bibek Lama</a>
+    <nav class="site-nav" aria-label="Sections" role="tablist">
+      <a href="#home" data-tab-link="home" role="tab">Home</a>
+      <a href="#skills" data-tab-link="skills" role="tab">Skills</a>
+      <a href="#projects" data-tab-link="projects" role="tab">Projects</a>
+      <a href="#resume" data-tab-link="resume" role="tab">Resume</a>
+      <a href="#contact" data-tab-link="contact" class="nav-cta" role="tab">Contact</a>
     </nav>
   </header>
 
   <main id="top">
     <!-- Hero: who I am and what I am looking for, in one screen -->
-    <section class="hero">
+    <section class="hero tab-panel" data-panel="home">
       <div class="hero-text">
         <p class="eyebrow">Toronto, Canada · Open Work Permit</p>
         <h1>IT support, QA testing, and junior software — done carefully.</h1>
         <p class="hero-lead">I am Bibek Lama, a Centennial College Software Engineering Technician graduate (April 2026) with a Google IT Support Professional Certificate. I am looking for a first IT role where I can learn, help users, and grow: IT support, QA, or junior software with light coding.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">See live projects</a>
+          <a class="button button-primary" href="#projects" data-tab-link="projects">See live projects</a>
           <button class="button button-secondary" type="button" data-download-resume>Download resume (PDF)</button>
         </div>
         <p class="hero-links">
@@ -55,7 +54,7 @@
     </section>
 
     <!-- About -->
-    <section id="about" class="section">
+    <section id="about" class="section tab-panel" data-panel="home">
       <h2>About</h2>
       <div class="two-column">
         <p>I studied software engineering at Centennial College and finished in April 2026. In my last SDLC course project, Stock Guard, I was Scrum Master for a team of seven — planning, documentation, meetings, and turning feedback into acceptance criteria and test cases. That work is where my interest in QA and support comes from: clear steps, careful checking, and helping people get unstuck.</p>
@@ -65,7 +64,7 @@
     </section>
 
     <!-- Skills: only what I can honestly claim -->
-    <section id="skills" class="section">
+    <section id="skills" class="section tab-panel" data-panel="skills" hidden>
       <h2>Skills</h2>
       <div class="skill-grid">
         <article class="skill-card">
@@ -108,7 +107,7 @@
     </section>
 
     <!-- Projects: live demos first, school work after -->
-    <section id="projects" class="section">
+    <section id="projects" class="section tab-panel" data-panel="projects" hidden>
       <h2>Projects</h2>
 
       <article class="project project-featured">
@@ -165,7 +164,7 @@
     </section>
 
     <!-- Background: education and work, honestly stated -->
-    <section id="background" class="section">
+    <section id="background" class="section tab-panel" data-panel="home">
       <h2>Background</h2>
       <div class="timeline">
         <article>
@@ -187,14 +186,14 @@
     </section>
 
     <!-- Resume -->
-    <section id="resume" class="section resume-section">
+    <section id="resume" class="section resume-section tab-panel" data-panel="resume" hidden>
       <h2>Resume</h2>
       <p>One page, updated December 2026. It lists my diploma, certificate, projects, and work history.</p>
       <button class="button button-primary" type="button" data-download-resume>Download resume (PDF)</button>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section contact-section">
+    <section id="contact" class="section contact-section tab-panel" data-panel="contact" hidden>
       <h2>Contact</h2>
       <p>I am in Toronto and eligible to work full-time for any employer in Canada on an open work permit. The fastest way to reach me is email or LinkedIn.</p>
       <div class="contact-actions">
