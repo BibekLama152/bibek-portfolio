@@ -39,3 +39,6 @@
   .site-nav a{padding:10px 13px;min-height:40px;display:inline-flex;align-items:center}
   .featured-grid .project-image{border-radius:17px 17px 0 0}
 }
+
+/* DEMO swipe tabs: vertical scroll stays native, sideways swipe reaches JS */
+main, footer { touch-action: pan-y; }
