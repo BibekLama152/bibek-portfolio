@@ -32,3 +32,13 @@
 @media (max-width:860px){.featured-grid{grid-template-columns:1fr}.featured-grid .project-image{height:260px}.contact-actions{grid-template-columns:1fr}}
 @media (max-width:640px){.cert-card{padding:22px;gap:16px}.cert-badge{flex-basis:56px;width:56px;height:56px;font-size:1.6rem}.cert-card h2{font-size:1.3rem}.section{padding:42px 0}.section>h2{font-size:1.7rem}.featured-grid .project-image{height:230px}.featured-grid .project-body{padding:20px}}
 @media (max-width:640px){.hero-intro{gap:16px;align-items:flex-start}.profile-photo{width:92px;height:92px;border-width:3px}}
+
+/* Phone tab nav edge fade + no dead gaps */
+@media (max-width:640px){
+  .site-nav{gap:2px;scroll-padding-inline:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 28px),transparent);padding-inline:6px}
+  .site-nav a{padding:10px 13px;min-height:40px;display:inline-flex;align-items:center}
+  .featured-grid .project-image{border-radius:17px 17px 0 0}
+}
+
+/* Swipe tabs: vertical scroll stays native, sideways swipe reaches JS */
+main, footer { touch-action: pan-y; }

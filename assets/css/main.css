@@ -264,3 +264,19 @@ main > .section.tab-panel { border-top: none; }
 .hero-intro{display:flex;align-items:center;gap:24px;margin-bottom:20px}
 .hero-intro h1{margin-bottom:0}
 .profile-photo{flex:0 0 auto;width:132px;height:132px;object-fit:cover;border-radius:50%;border:4px solid var(--surface);box-shadow:0 8px 24px rgba(30,50,38,.18)}
+
+/* UI details: Ariakit-style details: no dead nav gaps, nested corners, optical pills */
+:root{--radius:18px}
+.site-nav{gap:2px}
+.site-nav a{position:relative;padding:9px 14px;line-height:1}
+.site-nav a:not(.active):hover{background:#eef3ee;text-decoration:none}
+.site-nav .nav-cta{padding:10px 18px}
+.button{padding:13px 22px;line-height:1}
+.hero-actions,.contact-actions,.project-actions{gap:8px}
+.project{border-radius:var(--radius)}
+.project-image{border-radius:12px}
+.featured-grid .project{border-radius:var(--radius)}
+.featured-grid .project-image{border-radius:17px 17px 0 0}
+.cert-card{border-radius:var(--radius)}
+.skill-card,.repo-card,.hero-card{border-radius:var(--radius)}
+.contact-button{border-radius:14px;padding:24px 20px}
