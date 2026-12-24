@@ -52,11 +52,21 @@
       }
     });
     window.scrollTo(0, 0);
-    // Keep the active tab visible inside the sideways-scrolling phone nav.
+    // Keep the active tab visible in the sideways phone nav, scrolling
+    // only the smallest amount needed (nearest edge). Never centre it:
+    // centring pushed the nav to its end and looked out of sync.
     var nav = document.querySelector(".site-nav");
     var active = nav && nav.querySelector("[data-tab-link].active");
     if (nav && active && nav.scrollWidth > nav.clientWidth) {
-      nav.scrollLeft = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+      var navBox = nav.getBoundingClientRect();
+      var tabBox = active.getBoundingClientRect();
+      var pad = 24; // clear of the edge fade
+      if (tabBox.left < navBox.left + pad) {
+        nav.scrollLeft -= (navBox.left + pad) - tabBox.left;
+      } else if (tabBox.right > navBox.right - pad) {
+        nav.scrollLeft += tabBox.right - (navBox.right - pad);
+      }
+      // Fully visible already: leave nav exactly where it is.
     }
   }
 
